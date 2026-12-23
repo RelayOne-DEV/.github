@@ -1,11 +1,38 @@
-# RelayOne VPN для Android
+<div align="center">
 
-[Все версии и APK](https://github.com/RelayOne-DEV/.github/releases) · [Сайт](https://relayone.org/) · [Поддержка](https://t.me/relayone_support)
+<img src="https://avatars.githubusercontent.com/u/372772637?s=240&v=4" width="108" alt="RelayOne">
 
-## Установка
+# RelayOne VPN
 
-1. Откройте нужную версию и выберите **RelayOne.apk** в разделе **Assets**.
-2. Установите приложение на телефон с Android 10 или новее (ARM64 или ARMv7).
-3. Войдите в аккаунт RelayOne с активной подпиской, выберите сервер и подтвердите подключение VPN.
+**VPN для Android с автоматическим выбором сервера**
 
-Если у вас установлена отладочная сборка, удалите её перед первой установкой релизной версии. Локальные настройки при этом сбросятся.
+[![Сайт RelayOne](https://img.shields.io/badge/Сайт-RelayOne.org-6654D9?style=for-the-badge&logo=safari&logoColor=white&labelColor=30384E)](https://relayone.org/) [![Поддержка в Telegram](https://img.shields.io/badge/Поддержка-Telegram-117BB9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=30384E)](https://t.me/relayone_support)
+
+[![Скачать APK для Android](https://img.shields.io/badge/Android-Скачать_APK-087D68?style=for-the-badge&logo=android&logoColor=white&labelColor=30384E)](https://github.com/RelayOne-DEV/.github/releases/latest/download/RelayOne.apk)
+
+Android 10+ · ARM64 и ARMv7 · [Все версии](https://github.com/RelayOne-DEV/.github/releases)
+
+[Войти в личный кабинет](https://relayone.org/account)
+
+</div>
+
+---
+
+### Как подключиться
+
+1. [Скачайте RelayOne.apk](https://github.com/RelayOne-DEV/.github/releases/latest/download/RelayOne.apk) на телефон и откройте файл.
+2. Установите приложение и войдите в аккаунт RelayOne с активной подпиской.
+3. Выберите локацию или оставьте автоподбор. Нажмите кнопку подключения и подтвердите запрос Android.
+
+> Переходите с debug-версии? Сначала удалите тестовую сборку. Локальные настройки сбросятся, потребуется повторный вход.
+
+### Возможности
+
+| Раздел | Возможности |
+|---|---|
+| **Серверы** | Проверка пинга, поиск по названию и фильтр по протоколу |
+| **Приложения** | Выбор приложений, которые работают с VPN или без него |
+| **Быстрый доступ** | Управление VPN из шторки Android |
+| **Оформление** | Темы, иконки и вибрация при смене подключения |
+
+**На базе Xray** · VLESS · REALITY · XHTTP · Hysteria2
