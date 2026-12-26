@@ -8,7 +8,7 @@
 
 [![Сайт RelayOne](https://img.shields.io/badge/Сайт-RelayOne.org-6654D9?style=for-the-badge&logo=safari&logoColor=white&labelColor=30384E)](https://relayone.org/) [![Поддержка в Telegram](https://img.shields.io/badge/Поддержка-Telegram-117BB9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=30384E)](https://t.me/relayone_support)
 
-[![Скачать APK для Android](https://img.shields.io/badge/Android-Скачать_APK-087D68?style=for-the-badge&logo=android&logoColor=white&labelColor=30384E)](https://github.com/RelayOne-DEV/.github/releases/latest/download/RelayOne.apk) [![Скачать EXE для Windows x64](https://img.shields.io/badge/Windows-0.2.1_EXE-1767CA?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xIDFoMTB2MTBIMXptMTIgMGgxMHYxMEgxM3pNMSAxM2gxMHYxMEgxem0xMiAwaDEwdjEwSDEzeiIvPjwvc3ZnPg%3D%3D&labelColor=30384E)](https://github.com/RelayOne-DEV/.github/releases/download/windows-v0.2.1-alpha/RelayOne-Setup-x64.exe) ![iOS — скоро](https://img.shields.io/badge/iOS-Скоро-606A80?style=for-the-badge&logo=apple&logoColor=white&labelColor=30384E)
+[![Скачать APK для Android](https://img.shields.io/badge/Android-Скачать_APK-087D68?style=for-the-badge&logo=android&logoColor=white&labelColor=30384E)](https://github.com/RelayOne-DEV/.github/releases/latest/download/RelayOne.apk) [![Скачать EXE для Windows x64](https://img.shields.io/badge/Windows-0.2.3_EXE-1767CA?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xIDFoMTB2MTBIMXptMTIgMGgxMHYxMEgxM3pNMSAxM2gxMHYxMEgxem0xMiAwaDEwdjEwSDEzeiIvPjwvc3ZnPg%3D%3D&labelColor=30384E)](https://github.com/RelayOne-DEV/.github/releases/download/windows-v0.2.3-alpha/RelayOne-Setup-x64.exe) ![iOS — скоро](https://img.shields.io/badge/iOS-Скоро-606A80?style=for-the-badge&logo=apple&logoColor=white&labelColor=30384E)
 
 Android 10+ · Windows 10/11 x64 (альфа) · [Все версии](https://github.com/RelayOne-DEV/.github/releases)
 
@@ -18,23 +18,27 @@ Android 10+ · Windows 10/11 x64 (альфа) · [Все версии](https://g
 
 ---
 
-### Windows 0.2.1
+### Windows 0.2.3
 
-1. [Скачайте RelayOne-Setup-x64.exe](https://github.com/RelayOne-DEV/.github/releases/download/windows-v0.2.1-alpha/RelayOne-Setup-x64.exe). Закройте предыдущую версию и запустите установщик.
+1. [Скачайте RelayOne-Setup-x64.exe](https://github.com/RelayOne-DEV/.github/releases/download/windows-v0.2.3-alpha/RelayOne-Setup-x64.exe). Закройте предыдущую версию и запустите установщик.
 2. Откройте **RelayOne VPN** через меню «Пуск». Войдите в аккаунт и выберите сервер.
 3. Нажмите кнопку питания и подтвердите запрос Windows для подключения через Wintun.
+
+**Настройки** открываются вверху после входа. Здесь доступны профиль, баланс, устройства, тарифы, подарки и рефералы. Прокрутите вниз, чтобы изменить оформление, язык или правила маршрутизации. Доменные исключения из подписки включены по умолчанию. Изменения применяются при следующем подключении.
 
 **Автозапуск** вверху окна открывает приложение при входе в Windows. По умолчанию он выключен. VPN включается отдельно.
 
 > Альфа-версия без цифровой подписи. Работа туннеля на Windows ещё не проверена. При смене сервера трафик может временно идти напрямую.
 
 <details>
-<summary>Посмотреть новый вход и список серверов</summary>
+<summary>Посмотреть вход, серверы и настройки</summary>
 
-Экраны версии 0.2.1 с демонстрационными данными. Снимки интерфейса сделаны на Mac.
+Экраны версии 0.2.3 с демонстрационными данными. Снимки интерфейса сделаны на Mac.
 
 ![Вход в RelayOne для Windows](https://raw.githubusercontent.com/RelayOne-DEV/.github/main/profile/windows-login.png)
 ![Выбор локации и проверка задержки](https://raw.githubusercontent.com/RelayOne-DEV/.github/main/profile/windows-servers.png)
+
+![Настройки RelayOne](https://raw.githubusercontent.com/RelayOne-DEV/.github/main/profile/windows-settings.png)
 
 </details>
 

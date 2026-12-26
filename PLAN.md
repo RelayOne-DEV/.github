@@ -2,6 +2,12 @@
 
 [Каналы](SPEC.md) · [Проверки](AGENTS.md) · [Страница организации](profile/README.md)
 
+## 26 декабря 2026 · Настройки Windows
+
+- [x] [Windows 0.2.3 x64](https://github.com/RelayOne-DEV/.github/releases/tag/windows-v0.2.3-alpha) прошла 21 тест и проверку установки с повторной установкой и удалением. Получен EXE без входа. SHA-256 `2c511015c236d50141a6f536aa0bd0a905ec0a1b18aff69f78df85f90074d04d`.
+- [x] Подготовлены обе страницы с тремя снимками и инструкцией для настройки обхода VPN. Стабильная ссылка Android остаётся за APK.
+- [ ] Проверить Wintun на физическом ПК.
+
 ## 26 декабря 2026 · переход на EXE
 
 - [x] Выпуск [Windows 0.2.1](https://github.com/RelayOne-DEV/.github/releases/tag/windows-v0.2.1-alpha) заменил ZIP на единый установщик RelayOne-Setup-x64.exe. Обе страницы обновлены, включая превью и описание автозапуска.
