@@ -27,3 +27,6 @@
 
 ## Windows 0.2.6
 Обе страницы ссылаются на прямой EXE windows-v0.2.6-alpha. Android сохраняет latest.
+
+## Windows 0.2.7
+Прямой EXE windows-v0.2.7-alpha на обеих страницах. Публичный APK 0.22.0 остаётся latest.
