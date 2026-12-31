@@ -8,7 +8,7 @@
 
 [![Сайт RelayOne](https://img.shields.io/badge/Сайт-RelayOne.org-6654D9?style=for-the-badge&logo=safari&logoColor=white&labelColor=30384E)](https://relayone.org/) [![Поддержка в Telegram](https://img.shields.io/badge/Поддержка-Telegram-117BB9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=30384E)](https://t.me/relayone_support)
 
-[![Скачать Android 0.34.4 (APK)](https://img.shields.io/badge/Android-0.34.4_APK-087D68?style=for-the-badge&logo=android&logoColor=white&labelColor=30384E)](https://github.com/RelayOne-DEV/.github/releases/latest/download/RelayOne.apk) [![Windows Blood 0.4.4](https://img.shields.io/badge/Windows_Blood-0.4.4_Alpha-13766C?style=for-the-badge&labelColor=30384E)](https://github.com/RelayOne-DEV/.github/releases/tag/windows-v0.4.4-blood) [![Скачать EXE для Windows x64](https://img.shields.io/badge/Windows-0.3.0_EXE-1767CA?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xIDFoMTB2MTBIMXptMTIgMGgxMHYxMEgxM3pNMSAxM2gxMHYxMEgxem0xMiAwaDEwdjEwSDEzeiIvPjwvc3ZnPg%3D%3D&labelColor=30384E)](https://github.com/RelayOne-DEV/.github/releases/download/windows-v0.3.0-alpha/RelayOne-Setup-x64.exe) ![iOS — скоро](https://img.shields.io/badge/iOS-Скоро-606A80?style=for-the-badge&logo=apple&logoColor=white&labelColor=30384E)
+[![Скачать Android 0.34.4 (APK)](https://img.shields.io/badge/Android-0.34.4_APK-087D68?style=for-the-badge&logo=android&logoColor=white&labelColor=30384E)](https://github.com/RelayOne-DEV/.github/releases/latest/download/RelayOne.apk) [![Windows Blood 0.4.5](https://img.shields.io/badge/Windows_Blood-0.4.5_Alpha-13766C?style=for-the-badge&labelColor=30384E)](https://github.com/RelayOne-DEV/.github/releases/tag/windows-v0.4.5-blood) [![Скачать EXE для Windows x64](https://img.shields.io/badge/Windows-0.3.0_EXE-1767CA?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xIDFoMTB2MTBIMXptMTIgMGgxMHYxMEgxM3pNMSAxM2gxMHYxMEgxem0xMiAwaDEwdjEwSDEzeiIvPjwvc3ZnPg%3D%3D&labelColor=30384E)](https://github.com/RelayOne-DEV/.github/releases/download/windows-v0.3.0-alpha/RelayOne-Setup-x64.exe) ![iOS — скоро](https://img.shields.io/badge/iOS-Скоро-606A80?style=for-the-badge&logo=apple&logoColor=white&labelColor=30384E)
 
 Android 10+ · Windows 10/11 x64 (альфа) · [Все версии](https://github.com/RelayOne-DEV/.github/releases)
 
@@ -36,18 +36,18 @@ Android 10+ · Windows 10/11 x64 (альфа) · [Все версии](https://g
 
 Переподключите VPN, чтобы применить изменения. Они сохраняются на этом устройстве для всех локаций.
 
-### Windows Blood 0.4.4
+### Windows Blood 0.4.5
 
-[Открыть выпуск и скачать RelayOne-Windows-x64.exe](https://github.com/RelayOne-DEV/.github/releases/tag/windows-v0.4.4-blood). На странице выпуска в разделе **Assets** выберите EXE. Сборка для Windows 10/11 x64 без цифровой подписи. Требуется Microsoft Edge WebView2 Runtime.
+[Открыть выпуск и скачать RelayOne-Windows-x64.exe](https://github.com/RelayOne-DEV/.github/releases/tag/windows-v0.4.5-blood). На странице выпуска в разделе **Assets** выберите EXE. Сборка для Windows 10/11 x64 без цифровой подписи. Требуется Microsoft Edge WebView2 Runtime.
 
 Завершите предыдущий клиент. Если 0.4.1 зависла без окна, завершите её процессы RelayOne.exe в диспетчере задач. Установите **RelayOne Windows**. Установщик обновляет Blood Preview. Версия 0.3.0 останется отдельно. При первом входе новое устройство может занять место в подписке.
 
-Выберите Telegram и подтвердите запрос в боте. Можно отсканировать QR-код телефоном или воспользоваться почтой. По умолчанию работает локальный SOCKS5 на 127.0.0.1:21808 без пароля. Укажите этот адрес в нужной программе. Подключиться могут и другие локальные процессы. Режим TUN экспериментальный, нужны права администратора.
+Выберите Telegram и подтвердите запрос в боте. Можно отсканировать QR-код телефоном или воспользоваться почтой. При подключении в режиме SOCKS5 RelayOne включает системный HTTP-прокси Windows и открывает локальный SOCKS5 без пароля на 127.0.0.1:21808. После отключения возвращает прежние настройки. Уже активный прокси или сценарий PAC нужно отключить самостоятельно. Подключиться могут и другие локальные процессы. Режим TUN экспериментальный, нужны права администратора.
 
 После загрузки крестик скрывает окно в трей и оставляет подключение активным. Щёлкните значок RelayOne или снова запустите клиент, чтобы вернуть окно. Для выхода нажмите правой кнопкой по значку и выберите «Завершить работу». Вход действует до закрытия программы. Выбор программ для обхода TUN сохраняется локально. В профиле доступны баланс после входа через Telegram или почту, приглашения, история подарков и документы. Регистрация, выбор тарифа, продление, пополнение и управление устройствами открываются в клиенте. Платёжная страница работает в отдельном окне RelayOne. Некоторые способы оплаты с переходом в стороннее приложение могут быть недоступны. После оплаты проверьте баланс. В разделе «VPN для приложений» отметьте программы, которые должны работать напрямую при следующем запуске TUN. В настройках можно проверить версию Blood и скачать обновление с GitHub. Следующие инструкции по автообновлению Windows относятся к версии 0.3.0.
 
 <details>
-<summary>Интерфейс Blood 0.4.4 в Chromium с демонстрационными данными</summary>
+<summary>Интерфейс Blood 0.4.5 в Chromium с демонстрационными данными</summary>
 
 ![Вход](https://raw.githubusercontent.com/RelayOne-DEV/.github/main/profile/blood-login.png)
 ![Серверы](https://raw.githubusercontent.com/RelayOne-DEV/.github/main/profile/blood-servers.png)
