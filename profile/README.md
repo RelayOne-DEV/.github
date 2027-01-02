@@ -8,7 +8,7 @@
 
 [![Сайт RelayOne](https://img.shields.io/badge/Сайт-RelayOne.org-6654D9?style=for-the-badge&logo=safari&logoColor=white&labelColor=30384E)](https://relayone.org/) [![Поддержка в Telegram](https://img.shields.io/badge/Поддержка-Telegram-117BB9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=30384E)](https://t.me/relayone_support)
 
-[![Скачать Android 0.34.6 (APK)](https://img.shields.io/badge/Android-0.34.6_APK-087D68?style=for-the-badge&logo=android&logoColor=white&labelColor=30384E)](https://github.com/RelayOne-DEV/.github/releases/latest/download/RelayOne.apk) [![Windows Blood 0.4.5](https://img.shields.io/badge/Windows_Blood-0.4.5_Alpha-13766C?style=for-the-badge&labelColor=30384E)](https://github.com/RelayOne-DEV/.github/releases/tag/windows-v0.4.5-blood) [![Скачать EXE для Windows x64](https://img.shields.io/badge/Windows-0.3.0_EXE-1767CA?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xIDFoMTB2MTBIMXptMTIgMGgxMHYxMEgxM3pNMSAxM2gxMHYxMEgxem0xMiAwaDEwdjEwSDEzeiIvPjwvc3ZnPg%3D%3D&labelColor=30384E)](https://github.com/RelayOne-DEV/.github/releases/download/windows-v0.3.0-alpha/RelayOne-Setup-x64.exe) ![iOS — скоро](https://img.shields.io/badge/iOS-Скоро-606A80?style=for-the-badge&logo=apple&logoColor=white&labelColor=30384E)
+[![Скачать Android 0.34.7 (APK)](https://img.shields.io/badge/Android-0.34.7_APK-087D68?style=for-the-badge&logo=android&logoColor=white&labelColor=30384E)](https://github.com/RelayOne-DEV/.github/releases/latest/download/RelayOne.apk) [![Windows Blood 0.4.5](https://img.shields.io/badge/Windows_Blood-0.4.5_Alpha-13766C?style=for-the-badge&labelColor=30384E)](https://github.com/RelayOne-DEV/.github/releases/tag/windows-v0.4.5-blood) [![Скачать EXE для Windows x64](https://img.shields.io/badge/Windows-0.3.0_EXE-1767CA?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xIDFoMTB2MTBIMXptMTIgMGgxMHYxMEgxM3pNMSAxM2gxMHYxMEgxem0xMiAwaDEwdjEwSDEzeiIvPjwvc3ZnPg%3D%3D&labelColor=30384E)](https://github.com/RelayOne-DEV/.github/releases/download/windows-v0.3.0-alpha/RelayOne-Setup-x64.exe) ![iOS — скоро](https://img.shields.io/badge/iOS-Скоро-606A80?style=for-the-badge&logo=apple&logoColor=white&labelColor=30384E)
 
 Android 10+ · Windows 10/11 x64 (альфа) · [Все версии](https://github.com/RelayOne-DEV/.github/releases)
 
@@ -87,7 +87,13 @@ Android 10+ · Windows 10/11 x64 (альфа) · [Все версии](https://g
 
 Версия для iPhone в разработке. Ссылка на установку появится здесь.
 
-### Android 0.34.6
+### Android 0.34.7
+
+- Исправили загрузку серверов после входа через Telegram и почту. Поддерживаются новые и прежние ссылки RelayOne.
+- Если все места заняты, приложение предлагает открыть список устройств. После освобождения места нажмите «Повторить». Заново входить не нужно.
+- Уточнили сообщения о регистрации телефона и сбоях загрузки. В списке устройств показываем даты, которые подтвердил кабинет.
+
+**В версии 0.34.6**
 
 - Пинг завершается, когда все локации ответили. Повторную проверку можно запустить сразу.
 - Загрузка обновления продолжается после сворачивания. Уведомления сообщают о новой версии и готовности APK. В окне обновления видно, что изменилось.
@@ -125,7 +131,7 @@ Android 10+ · Windows 10/11 x64 (альфа) · [Все версии](https://g
 
 Войти можно по почте, через Telegram или по QR-коду. Если кабинет временно недоступен, ранее загруженные серверы остаются доступны до окончания подписки.
 
-При открытии RelayOne проверяет версию в фоне. Проверить вручную можно в настройках, а до входа — через поддержку. При входе по ссылке для доступа к балансу и устройствам подтвердите аккаунт в Telegram. [Подробнее о выпуске](https://github.com/RelayOne-DEV/.github/releases/tag/v0.34.6)
+При открытии RelayOne проверяет версию в фоне. Проверить вручную можно в настройках, а до входа — через поддержку. При входе по ссылке для доступа к балансу и устройствам подтвердите аккаунт в Telegram. [Подробнее о выпуске](https://github.com/RelayOne-DEV/.github/releases/tag/v0.34.7)
 
 1. [Скачайте RelayOne.apk](https://github.com/RelayOne-DEV/.github/releases/latest/download/RelayOne.apk) на телефон и откройте файл.
 2. Если у вас стоит версия 0.30.0, 0.31.0, 0.31.1 или 0.32.0 с этой страницы, нажмите **«Обновить»**. При первой установке войдите в аккаунт RelayOne с активной подпиской.
